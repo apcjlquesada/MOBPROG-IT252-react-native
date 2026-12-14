@@ -1,0 +1,16 @@
+--2026-12-14 19:45:50--  http://localhost:38239/auth/callback?code=c2dc5e37-5342-414d-86c6-1a2a42fa0f26
+Resolving localhost (localhost)... ::1, 127.0.0.1
+Connecting to localhost (localhost)|::1|:38239... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://expo.dev/oauth/expo-cli?result=error [following]
+--2026-12-14 19:45:50--  https://expo.dev/oauth/expo-cli?result=error
+Resolving expo.dev (expo.dev)... 104.18.4.104, 104.18.5.104, 2606:4700::6812:568, ...
+Connecting to expo.dev (expo.dev)|104.18.4.104|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘callback?code=c2dc5e37-5342-414d-86c6-1a2a42fa0f26’
+
+           callback?co     [<=>                         ]       0  --.-KB/s               callback?code=c2dc5e37     [ <=>                        ]  55.03K  --.-KB/s    in 0.006s  
+
+2026-12-14 19:45:51 (9.26 MB/s) - ‘callback?code=c2dc5e37-5342-414d-86c6-1a2a42fa0f26’ saved [56346]
+
